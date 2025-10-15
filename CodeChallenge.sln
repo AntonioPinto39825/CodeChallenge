@@ -1,0 +1,36 @@
+﻿
+Microsoft Visual Studio Solution File, Format Version 12.00
+# Visual Studio Version 17
+VisualStudioVersion = 17.14.36511.14
+MinimumVisualStudioVersion = 10.0.40219.1
+Project("{FAE04EC0-301F-11D3-BF4B-00C04F79EFBC}") = "CodeChallengeApi", "CodeChallengeApi\CodeChallengeApi.csproj", "{48F6FFB8-13F2-46E2-8C6A-69F59F4BECB5}"
+EndProject
+Project("{FAE04EC0-301F-11D3-BF4B-00C04F79EFBC}") = "CodeChallengeTests", "CodeChallengeTests\CodeChallengeTests.csproj", "{28E5C125-1E61-4DD3-9DDD-76661943FEF3}"
+EndProject
+Project("{2150E333-8FDC-42A3-9474-1A3956D46DE8}") = "Itens de Solução", "Itens de Solução", "{380A7511-A354-6D7A-0CC0-8FA1F1BA7B6C}"
+	ProjectSection(SolutionItems) = preProject
+		README.md = README.md
+	EndProjectSection
+EndProject
+Global
+	GlobalSection(SolutionConfigurationPlatforms) = preSolution
+		Debug|Any CPU = Debug|Any CPU
+		Release|Any CPU = Release|Any CPU
+	EndGlobalSection
+	GlobalSection(ProjectConfigurationPlatforms) = postSolution
+		{48F6FFB8-13F2-46E2-8C6A-69F59F4BECB5}.Debug|Any CPU.ActiveCfg = Debug|Any CPU
+		{48F6FFB8-13F2-46E2-8C6A-69F59F4BECB5}.Debug|Any CPU.Build.0 = Debug|Any CPU
+		{48F6FFB8-13F2-46E2-8C6A-69F59F4BECB5}.Release|Any CPU.ActiveCfg = Release|Any CPU
+		{48F6FFB8-13F2-46E2-8C6A-69F59F4BECB5}.Release|Any CPU.Build.0 = Release|Any CPU
+		{28E5C125-1E61-4DD3-9DDD-76661943FEF3}.Debug|Any CPU.ActiveCfg = Debug|Any CPU
+		{28E5C125-1E61-4DD3-9DDD-76661943FEF3}.Debug|Any CPU.Build.0 = Debug|Any CPU
+		{28E5C125-1E61-4DD3-9DDD-76661943FEF3}.Release|Any CPU.ActiveCfg = Release|Any CPU
+		{28E5C125-1E61-4DD3-9DDD-76661943FEF3}.Release|Any CPU.Build.0 = Release|Any CPU
+	EndGlobalSection
+	GlobalSection(SolutionProperties) = preSolution
+		HideSolutionNode = FALSE
+	EndGlobalSection
+	GlobalSection(ExtensibilityGlobals) = postSolution
+		SolutionGuid = {AAA9B966-F080-4B36-A830-5200A7C74EEE}
+	EndGlobalSection
+EndGlobal
