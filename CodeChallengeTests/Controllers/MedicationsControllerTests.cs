@@ -56,18 +56,20 @@ namespace MedicationCodeChallenge.Tests.Controllers
             result.Should().BeOfType<NoContentResult>();
         }
 
-        [Fact]
-        public async Task Create_ShouldReturnBadRequest_WhenQuantityIsZero()
+        [Theory]
+        [InlineData(0)]
+        [InlineData(-5)]
+        public async Task Create_ShouldReturnBadRequest_WhenQuantityIsZeroOrNegative(int quantity)
         {
             // Arrange
             var dto = new CreateMedicationDto
             {
                 Name = "Aspirin",
-                Quantity = 0  
+                Quantity = quantity
             };
 
             _mockService
-                .Setup(s => s.CreateAsync(dto))
+                .Setup(s => s.CreateAsync(It.Is<CreateMedicationDto>(d => d.Quantity <= 0)))
                 .ThrowsAsync(new ArgumentException("A quantidade deve ser maior que zero"));
 
             // Act
@@ -77,6 +79,8 @@ namespace MedicationCodeChallenge.Tests.Controllers
             var badRequestResult = result.Result as BadRequestObjectResult;
             badRequestResult.Should().NotBeNull();
             badRequestResult!.StatusCode.Should().Be(400);
+            badRequestResult.Value.Should().BeEquivalentTo(new { message = "A quantidade deve ser maior que zero" });
         }
+
     }
 }
